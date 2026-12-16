@@ -64,7 +64,11 @@ export default function Home() {
       setRole(userRole);
       setTab(userRole === 'admin' ? 'dashboard' : 'submit');
       loadData(userRole);
-    }).catch(() => {});
+    }).catch((e) => {
+      notify(e.message || 'Failed to connect to API. Check NEXT_PUBLIC_API_URL.', 'error');
+      setRole('passenger');
+      setTab('submit');
+    });
   }, [session]);
 
   async function signIn(e: React.FormEvent) {

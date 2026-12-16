@@ -28,7 +28,7 @@ TIME_ZONE = 'Africa/Kigali'
 USE_I18N = True
 USE_TZ = True
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
-CORS_ALLOWED_ORIGINS = [os.getenv('FRONTEND_ORIGIN','http://localhost:3000')]
+CORS_ALLOWED_ORIGINS = [o.strip() for o in os.getenv('FRONTEND_ORIGIN','http://localhost:3000').split(',') if o.strip()]
 REST_FRAMEWORK = {
  'DEFAULT_AUTHENTICATION_CLASSES': ['portal.authentication.SupabaseAuthentication'],
  'DEFAULT_PERMISSION_CLASSES': ['rest_framework.permissions.IsAuthenticated'],
