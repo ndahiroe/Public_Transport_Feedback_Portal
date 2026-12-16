@@ -2,6 +2,10 @@
 **Student:** NDAHIRO Emmanuel | **Reg. No.:** 223017094 | **Project:** 62  
 **Stack:** Supabase (PostgreSQL + Auth), Django REST Framework, Next.js.
 
+## Live Demo
+- **Frontend:** https://public-transport-feedback-portal.vercel.app
+- **Backend API:** https://public-transport-feedback-portal.onrender.com/api/
+
 ## Features
 - Passenger and admin roles.
 - Routes list and route detail.
