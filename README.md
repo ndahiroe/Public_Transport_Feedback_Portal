@@ -12,6 +12,14 @@
 - Supabase access-token verification by Django.
 - Automated API tests and curl examples.
 
+## Demo Credentials
+
+| Role | Email | Password |
+|---|---|---|
+| Admin | ndahiroemmy965uel100@gmail.com | Admin1234! |
+
+New accounts created via the sign-up screen default to the **passenger** role.
+
 ## 1. Requirements
 - Python 3.11+
 - Node.js 20+
